@@ -1,7 +1,7 @@
 {
   "dealership": "Carter Gm Burnaby",
-  "generated_at": "2026-11-18T21:22:43",
-  "vehicle_count": 319,
+  "generated_at": "2026-12-09T20:35:19",
+  "vehicle_count": 304,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -264,17 +264,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chevrolet Express Cargo Van \"CARGO 3500 135\"\" WB\"",
-      "vin": "1GCZGGF73S1214638",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/e51629c74f68.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Express",
-      "condition": "new",
-      "price": 59656.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Buick Enclave Avenir",
       "vin": "5GAEVCKSXTJ398924",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/4f48e0251dde.html",
@@ -360,17 +349,6 @@
       "model": "Envision",
       "condition": "new",
       "price": 52922.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Buick Envision Avenir",
-      "vin": "LRBFZSR45TD084412",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/72fa376a1c73.html",
-      "year": 2026,
-      "make": "Buick",
-      "model": "Envision",
-      "condition": "new",
-      "price": 53622.0,
       "price_currency": "CAD"
     },
     {
@@ -749,17 +727,6 @@
     },
     {
       "name": "2026 Chevrolet Equinox EV LT",
-      "vin": "3GN7DLRP6TS193067",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/e2921f75c148.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 42226.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Equinox EV LT",
       "vin": "3GN7DLRP7TS192428",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/8cbba1798f34.html",
       "year": 2026,
@@ -793,13 +760,35 @@
     },
     {
       "name": "2026 Chevrolet Silverado 1500 Custom",
-      "vin": "3GCPKBEK4TG517073",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/4415b7afa78f.html",
+      "vin": "1GCPKBEK1TZ580972",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/cfabb3b81fea.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 62421.0,
+      "price": 68281.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 Custom",
+      "vin": "1GCPKBEKXTZ583627",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/cc73d373d7ae.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 67195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 LT",
+      "vin": "1GCUKDE8XTZ580794",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/2025c8334f8c.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 68260.0,
       "price_currency": "CAD"
     },
     {
@@ -815,17 +804,6 @@
     },
     {
       "name": "2026 Chevrolet Silverado 1500 LT",
-      "vin": "1GCUKDED6TZ561060",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/53995d2ca7d4.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 56876.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 LT",
       "vin": "1GCUKDED8TZ554742",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/9ca1fa3ad5a1.html",
       "year": 2026,
@@ -833,17 +811,6 @@
       "model": "Silverado 1500",
       "condition": "new",
       "price": 57865.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 LT",
-      "vin": "1GCUKDEDXTZ560865",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/86e024c251b2.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 61876.0,
       "price_currency": "CAD"
     },
     {
@@ -891,17 +858,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 RST",
-      "vin": "3GCUKEED3TG212153",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/b3f49e3d4969.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 66071.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 3500HD High Country",
       "vin": "1GC4KVEY7TF381113",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/52b077f520d4.html",
@@ -910,17 +866,6 @@
       "model": "Silverado 3500HD",
       "condition": "new",
       "price": 116375.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500HD LT",
-      "vin": "1GC4KTE74TF405086",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/e45e7bfd868b.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500HD",
-      "condition": "new",
-      "price": 74460.0,
       "price_currency": "CAD"
     },
     {
@@ -954,17 +899,6 @@
       "model": "Silverado 3500HD",
       "condition": "new",
       "price": 86621.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500HD LTZ",
-      "vin": "2GC4KUEY3T1230688",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/0d1c1fe9dd8e.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500HD",
-      "condition": "new",
-      "price": 100090.0,
       "price_currency": "CAD"
     },
     {
@@ -1031,17 +965,6 @@
       "model": "Suburban",
       "condition": "new",
       "price": 118225.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Suburban High Country",
-      "vin": "1GNS6GKL2TR297111",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/25fce38feb0b.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Suburban",
-      "condition": "new",
-      "price": 109915.0,
       "price_currency": "CAD"
     },
     {
@@ -1200,6 +1123,17 @@
     },
     {
       "name": "2026 Chevrolet Trailblazer RS",
+      "vin": "KL79MUSL1TB333081",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/1fd046f3421f.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "new",
+      "price": 43115.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Trailblazer RS",
       "vin": "KL79MUSL5TB257042",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/f29e6205ea52.html",
       "year": 2026,
@@ -1207,6 +1141,17 @@
       "model": "Trailblazer",
       "condition": "new",
       "price": 43105.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Trailblazer RS",
+      "vin": "KL79MUSL6TB336798",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/97d6f8555944.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "new",
+      "price": 44115.0,
       "price_currency": "CAD"
     },
     {
@@ -1265,17 +1210,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Trax ACTIV",
-      "vin": "KL77LKE26TC041437",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/583f715da305.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 32118.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Trax LT",
       "vin": "KL77LHE20TC103434",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/2abe2496db6c.html",
@@ -1283,7 +1217,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 30692.0,
+      "price": 30725.0,
       "price_currency": "CAD"
     },
     {
@@ -1294,7 +1228,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 31082.0,
+      "price": 31115.0,
       "price_currency": "CAD"
     },
     {
@@ -1305,7 +1239,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 30587.0,
+      "price": 30620.0,
       "price_currency": "CAD"
     },
     {
@@ -1316,7 +1250,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 30587.0,
+      "price": 30620.0,
       "price_currency": "CAD"
     },
     {
@@ -1338,7 +1272,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 31787.0,
+      "price": 31820.0,
       "price_currency": "CAD"
     },
     {
@@ -1349,7 +1283,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 30783.0,
+      "price": 30816.0,
       "price_currency": "CAD"
     },
     {
@@ -1360,7 +1294,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 31082.0,
+      "price": 31115.0,
       "price_currency": "CAD"
     },
     {
@@ -1371,7 +1305,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 31082.0,
+      "price": 31115.0,
       "price_currency": "CAD"
     },
     {
@@ -1382,7 +1316,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "new",
-      "price": 31082.0,
+      "price": 31115.0,
       "price_currency": "CAD"
     },
     {
@@ -1393,7 +1327,7 @@
       "make": "GMC",
       "model": "Acadia",
       "condition": "new",
-      "price": 74542.0,
+      "price": 74575.0,
       "price_currency": "CAD"
     },
     {
@@ -1404,7 +1338,7 @@
       "make": "GMC",
       "model": "Acadia",
       "condition": "new",
-      "price": 76487.0,
+      "price": 76520.0,
       "price_currency": "CAD"
     },
     {
@@ -1415,7 +1349,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 58527.0,
+      "price": 58560.0,
       "price_currency": "CAD"
     },
     {
@@ -1426,7 +1360,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 62292.0,
+      "price": 62325.0,
       "price_currency": "CAD"
     },
     {
@@ -1437,7 +1371,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 65762.0,
+      "price": 65795.0,
       "price_currency": "CAD"
     },
     {
@@ -1448,7 +1382,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 58032.0,
+      "price": 58065.0,
       "price_currency": "CAD"
     },
     {
@@ -1567,6 +1501,28 @@
       "condition": "new"
     },
     {
+      "name": "2026 GMC Savana Cargo Van BASE",
+      "vin": "1GTW7AFP4T1241705",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/8ae3b8bf3c2f.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Savana",
+      "condition": "new",
+      "price": 58256.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 AT4",
+      "vin": "1GTUUEEL8TZ345993",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/44248eea93f2.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 100316.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 GMC Sierra 1500 AT4X",
       "vin": "3GTUUFEL3TG402655",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/8265a0799c91.html",
@@ -1575,17 +1531,6 @@
       "model": "Sierra 1500",
       "condition": "new",
       "price": 95487.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Denali",
-      "vin": "3GTUUGED3TG129568",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/8e3e05f98646.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 84033.0,
       "price_currency": "CAD"
     },
     {
@@ -1612,30 +1557,8 @@
     },
     {
       "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "1GTPUCEK2TZ475387",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/841e36c06f11.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 60492.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
       "vin": "1GTUUCED7TZ521199",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/a6a044a074c4.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 66707.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "1GTUUCED8TZ502466",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/fef99b0fa001.html",
       "year": 2026,
       "make": "GMC",
       "model": "Sierra 1500",
@@ -1707,61 +1630,6 @@
       "model": "Sierra 1500",
       "condition": "new",
       "price": 70328.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "3GTUUCED4TG130060",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/00ac94deecdb.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 67050.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "3GTUUCED4TG525551",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/ba84afada47a.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 72087.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "3GTUUCED6TG525552",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/c162f4e7aeb4.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 71757.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "3GTUUCED9TG520281",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/6608db08008b.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 72087.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation",
-      "vin": "3GTUUCEDXTG520273",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/6ab757eb0848.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 72087.0,
       "price_currency": "CAD"
     },
     {
@@ -1864,17 +1732,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 1500 SLE",
-      "vin": "3GTUUBEDXTG129487",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/bb18cb49e2e1.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 62142.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 GMC Sierra 3500HD AT4",
       "vin": "1GT4UVEY2TF426758",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/3da20c02242b.html",
@@ -1897,6 +1754,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 GMC Sierra 3500HD AT4",
+      "vin": "1GT4UVEY9TF448661",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/6d63b37a6da6.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 3500HD",
+      "condition": "new",
+      "price": 110715.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 GMC Sierra 3500HD Denali",
       "vin": "1GT4UWEY2TF441766",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/f9bdd33df145.html",
@@ -1905,17 +1773,6 @@
       "model": "Sierra 3500HD",
       "condition": "new",
       "price": 108880.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 3500HD Denali",
-      "vin": "1GT4UWEY6TF412318",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/e9d043b5d106.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "new",
-      "price": 108763.0,
       "price_currency": "CAD"
     },
     {
@@ -2007,17 +1864,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Terrain AWD Denali",
-      "vin": "3GKALZEG4TL254120",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/e19bb60015c7.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "new",
-      "price": 49873.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 GMC Yukon Denali",
       "vin": "1GKS2DKL5TR364145",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/44ffd0876bce.html",
@@ -2068,30 +1914,8 @@
     },
     {
       "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV0VF113616",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/455965829d2c.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 41908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
       "vin": "1G1FY6EV0VF117343",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/c63a7f53432f.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 42403.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV0VF117360",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/df1c92545939.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Bolt",
@@ -2134,30 +1958,19 @@
     },
     {
       "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV3VF117367",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/ca63a24a5ce8.html",
+      "vin": "1G1FY6EV3VF111066",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/b65af7dc8423.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Bolt",
       "condition": "new",
-      "price": 42403.0,
+      "price": 43834.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Chevrolet Bolt LT",
       "vin": "1G1FY6EV4VF116180",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/aad935f505f2.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 42403.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV4VF116194",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/2312538b784a.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Bolt",
@@ -2178,50 +1991,6 @@
     },
     {
       "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV4VF120990",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/93e9981f4dab.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 42512.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV5VF111764",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/511a3310f731.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 41908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV5VF120822",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/20a601809fec.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 42213.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV5VF124465",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/b107165c1664.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 44002.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
       "vin": "1G1FY6EV6VF123616",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/23fba7948744.html",
       "year": 2027,
@@ -2233,28 +2002,6 @@
     },
     {
       "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV8VF120989",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/23f0e087dc59.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 42512.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV9VF107149",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/7bf5fe9b96e2.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 40934.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
       "vin": "1G1FY6EV9VF123609",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/83f0d4423af9.html",
       "year": 2027,
@@ -2262,50 +2009,6 @@
       "model": "Bolt",
       "condition": "new",
       "price": 43007.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV9VF123948",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/d81d19a38908.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 43507.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EV9VF123951",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/9dc1373a949e.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 43507.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EVXVF114773",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/badfc9778e81.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 42903.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt LT",
-      "vin": "1G1FY6EVXVF120993",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/f967ada1c068.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 42512.0,
       "price_currency": "CAD"
     },
     {
@@ -2365,17 +2068,6 @@
     },
     {
       "name": "2027 Chevrolet Bolt RS",
-      "vin": "1G1FZ6EV2VF119754",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/965fa942826c.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 42982.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt RS",
       "vin": "1G1FZ6EV4VF119559",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/d28e15c1a006.html",
       "year": 2027,
@@ -2389,28 +2081,6 @@
       "name": "2027 Chevrolet Bolt RS",
       "vin": "1G1FZ6EV4VF119562",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/a6e1ed2aefad.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 39503.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt RS",
-      "vin": "1G1FZ6EV5VF111230",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/4b990562e617.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 39008.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt RS",
-      "vin": "1G1FZ6EV5VF119568",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/31a6fa25484d.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Bolt",
@@ -2438,17 +2108,6 @@
       "model": "Bolt",
       "condition": "new",
       "price": 40107.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Bolt RS",
-      "vin": "1G1FZ6EV7VF120267",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/23e9f451a436.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 39612.0,
       "price_currency": "CAD"
     },
     {
@@ -2507,6 +2166,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Chevrolet Corvette 1LT",
+      "vin": "1G1YA2D50V5104671",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/7d678d380772.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "condition": "new",
+      "price": 99470.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Chevrolet Corvette 2LT",
       "vin": "1G1YT2D59V5300179",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/ed748aac772c.html",
@@ -2553,15 +2223,6 @@
     },
     {
       "name": "2027 Chevrolet Equinox AWD LT",
-      "vin": "3GNAXPEG1VL144494",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/857eb4984463.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Chevrolet Equinox AWD LT",
       "vin": "3GNAXPEG4VL161225",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/c3a2996b0934.html",
       "year": 2027,
@@ -2591,15 +2252,6 @@
       "name": "2027 Chevrolet Equinox AWD LT",
       "vin": "3GNAXPEG5VL161010",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/10f6b6d244ef.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Chevrolet Equinox AWD LT",
-      "vin": "3GNAXPEG6VL172694",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/daf5ddc431e4.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Equinox",
@@ -2681,15 +2333,6 @@
       "name": "2027 Chevrolet Equinox AWD RS",
       "vin": "3GNAXTEG6VL165639",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/e9c7e72ff265.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Chevrolet Equinox AWD RS",
-      "vin": "3GNAXTEG6VL175975",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/ef4623d23bb7.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Equinox",
@@ -2882,39 +2525,6 @@
     },
     {
       "name": "2027 Chevrolet Equinox EV LT1 w/PCY",
-      "vin": "3GN7DMRPXVS109034",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/a16304933614.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 44522.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY",
-      "vin": "3GN7DMRR1VS107965",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/7cac54fa1a02.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 47608.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY",
-      "vin": "3GN7DMRR1VS115029",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/c48dd1bbc1f6.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Equinox EV",
-      "condition": "new",
-      "price": 48835.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Equinox EV LT1 w/PCY",
       "vin": "3GN7DMRR4VS107118",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/39fbe8bc20ab.html",
       "year": 2027,
@@ -2937,6 +2547,17 @@
     },
     {
       "name": "2027 Chevrolet Equinox EV LT1 w/PCY",
+      "vin": "3GN7DMRR8VS115030",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/af7bef8ccd31.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 48355.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY",
       "vin": "3GN7DMRRXVS112145",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/034b86038974.html",
       "year": 2027,
@@ -2944,6 +2565,160 @@
       "model": "Equinox EV",
       "condition": "new",
       "price": 48022.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox EV LT2 w/PDE",
+      "vin": "3GN7DNRR2VS117572",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/d10e2eeb4b8c.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "new",
+      "price": 53336.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van \"CARGO 2500 135\"\" WB\"",
+      "vin": "1GCWGAFP0V1120852",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/e2bf6facd2a9.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van \"CARGO 2500 135\"\" WB\"",
+      "vin": "1GCWGAFP3V1125995",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/0799ec6f553d.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van \"CARGO 2500 135\"\" WB\"",
+      "vin": "1GCWGAFP3V1126046",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/c58f7e92f4e4.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van \"CARGO 2500 135\"\" WB\"",
+      "vin": "1GCWGAFP9V1120896",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/baa00fce25bb.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van \"CARGO 2500 135\"\" WB\"",
+      "vin": "1GCWGAFP9V1126018",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/88e73073b1a1.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van \"CARGO 2500 135\"\" WB\"",
+      "vin": "1GCWGAFP9V1126052",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/a3aa818f0660.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van \"CARGO 2500 135\"\" WB\"",
+      "vin": "1GCWGAFPXV1126013",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/b2132ae0421d.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van BASE",
+      "vin": "1GCWGAFP2V1125857",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/cbfab9baa020.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van BASE",
+      "vin": "1GCWGAFP5V1125903",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/7758fa790436.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van BASE",
+      "vin": "1GCWGAFP7V1126034",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/4b44e697c8ee.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van BASE",
+      "vin": "1GCWGAFP9V1125919",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/c0e16871e5fa.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Express Cargo Van BASE",
+      "vin": "1GCWGAFPXV1125914",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/c00b750e345d.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Express",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 High Country",
+      "vin": "3GCUKDEM4VG101771",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/2e712a36f535.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 103085.0,
       "price_currency": "CAD"
     },
     {
@@ -3007,31 +2782,26 @@
       "condition": "new"
     },
     {
-      "name": "2027 Chevrolet Traverse RS",
-      "vin": "1GNEVLKS7VJ165320",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/d99e8ad84fd4.html",
+      "name": "2027 Chevrolet Traverse Z71",
+      "vin": "1GNEVJKS2VJ217781",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/ee1591af3a08.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Traverse",
-      "condition": "new"
+      "condition": "new",
+      "price": 65965.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Chevrolet Traverse Z71",
-      "vin": "1GNEVJKS0VJ160853",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/04fa9f2b9231.html",
+      "vin": "1GNEVJKS5VJ205754",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/9666235755c3.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Traverse",
-      "condition": "new"
-    },
-    {
-      "name": "2027 Chevrolet Traverse Z71",
-      "vin": "1GNEVJKS6VJ156113",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/5ee27c7eefb1.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Traverse",
-      "condition": "new"
+      "condition": "new",
+      "price": 69350.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Chevrolet Traverse Z71",
@@ -3041,6 +2811,28 @@
       "make": "Chevrolet",
       "model": "Traverse",
       "condition": "new"
+    },
+    {
+      "name": "2027 Chevrolet Traverse Z71",
+      "vin": "1GNEVJKSXVJ217401",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/bccba18bfd5c.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "new",
+      "price": 70661.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Traverse Z71",
+      "vin": "1GNEVJKSXVJ217625",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/e92c7ec590cc.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "condition": "new",
+      "price": 65470.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 GMC Acadia Denali",
@@ -3066,17 +2858,6 @@
     },
     {
       "name": "2027 GMC Acadia Elevation",
-      "vin": "1GKEMNKS9VJ152225",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/8368981202f9.html",
-      "year": 2027,
-      "make": "GMC",
-      "model": "Acadia",
-      "condition": "new",
-      "price": 59997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 GMC Acadia Elevation",
       "vin": "1GKEMNKSXVJ151116",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/92ad9a7eff0e.html",
       "year": 2027,
@@ -3084,6 +2865,28 @@
       "model": "Acadia",
       "condition": "new",
       "price": 56402.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Savana Cargo Van \"CARGO 2500 135\"\" WB\"",
+      "vin": "1GTW7AFP6V1125845",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/aea5595ed515.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Savana",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Savana Cargo Van \"CARGO 2500 135\"\" WB\"",
+      "vin": "1GTW7AFP8V1125751",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/b96ab2cd99c1.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Savana",
+      "condition": "new",
+      "price": 59491.0,
       "price_currency": "CAD"
     },
     {
@@ -3099,8 +2902,52 @@
     },
     {
       "name": "2027 GMC Savana Cargo Van BASE",
+      "vin": "1GTW7AFP5V1125688",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/8507dd4a8a94.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Savana",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Savana Cargo Van BASE",
+      "vin": "1GTW7AFP5V1125805",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/543dd8d32f0d.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Savana",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Savana Cargo Van BASE",
       "vin": "1GTW7AFP8V1125572",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/ab7298c8f1e7.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Savana",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Savana Cargo Van BASE",
+      "vin": "1GTW7AFP8V1125765",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/673bcbf429f9.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Savana",
+      "condition": "new",
+      "price": 59491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Savana Cargo Van BASE",
+      "vin": "1GTW7AFP9V1125676",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/9ae4eb2a8555.html",
       "year": 2027,
       "make": "GMC",
       "model": "Savana",
@@ -3131,14 +2978,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 GMC Sierra 1500 Denali",
-      "vin": "3GTUULEMXVG102461",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/5318400dc59c.html",
+      "name": "2027 GMC Sierra 1500 AT4",
+      "vin": "3GTUUPEM5VG123354",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/a350930830cf.html",
       "year": 2027,
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 103105.0,
+      "price": 96900.0,
       "price_currency": "CAD"
     },
     {
@@ -3153,20 +3000,20 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 GMC Terrain AWD AT4",
-      "vin": "3GKALYEG2VL259510",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/02dfc2082431.html",
+      "name": "2027 GMC Sierra 1500 Elevation",
+      "vin": "3GTUUKEM4VG124644",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/ace76d390e47.html",
       "year": 2027,
       "make": "GMC",
-      "model": "Terrain",
+      "model": "Sierra 1500",
       "condition": "new",
-      "price": 53715.0,
+      "price": 86700.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 GMC Terrain AWD AT4",
-      "vin": "3GKALYEG3VL261623",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/360966f4dff6.html",
+      "vin": "3GKALYEG2VL259510",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/02dfc2082431.html",
       "year": 2027,
       "make": "GMC",
       "model": "Terrain",
@@ -3191,6 +3038,17 @@
       "make": "GMC",
       "model": "Terrain",
       "condition": "new"
+    },
+    {
+      "name": "2027 GMC Terrain AWD AT4",
+      "vin": "3GKALYEG7VL216782",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/f1689428280a.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Terrain",
+      "condition": "new",
+      "price": 51065.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 GMC Terrain AWD AT4",
@@ -3288,17 +3146,6 @@
       "model": "Terrain",
       "condition": "new",
       "price": 47750.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 GMC Yukon AT4 Ultimate",
-      "vin": "1GKS2VKL2VR170794",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/9fa0fe99d993.html",
-      "year": 2027,
-      "make": "GMC",
-      "model": "Yukon",
-      "condition": "new",
-      "price": 132675.0,
       "price_currency": "CAD"
     },
     {
