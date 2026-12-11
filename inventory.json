@@ -1,7 +1,7 @@
 {
   "dealership": "Carter Gm Burnaby",
-  "generated_at": "2026-12-10T18:05:12",
-  "vehicle_count": 321,
+  "generated_at": "2026-12-10T21:53:55",
+  "vehicle_count": 318,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1387,17 +1387,6 @@
     },
     {
       "name": "2026 Chevrolet Trax LT",
-      "vin": "KL77LHE24TC025806",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/7bcb066add9c.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 28820.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Trax LT",
       "vin": "KL77LHE27TC080430",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/45dd9dfe93db.html",
       "year": 2026,
@@ -1525,7 +1514,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 70902.0,
+      "price": 70935.0,
       "price_currency": "CAD"
     },
     {
@@ -1536,7 +1525,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 60912.0,
+      "price": 60945.0,
       "price_currency": "CAD"
     },
     {
@@ -1547,7 +1536,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 58592.0,
+      "price": 58625.0,
       "price_currency": "CAD"
     },
     {
@@ -1558,7 +1547,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 60342.0,
+      "price": 60375.0,
       "price_currency": "CAD"
     },
     {
@@ -1569,7 +1558,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 59502.0,
+      "price": 59535.0,
       "price_currency": "CAD"
     },
     {
@@ -1580,7 +1569,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "new",
-      "price": 56762.0,
+      "price": 56795.0,
       "price_currency": "CAD"
     },
     {
@@ -1591,7 +1580,7 @@
       "make": "GMC",
       "model": "Hummer EV",
       "condition": "new",
-      "price": 133321.0,
+      "price": 132354.0,
       "price_currency": "CAD"
     },
     {
@@ -1602,7 +1591,7 @@
       "make": "GMC",
       "model": "Hummer EV",
       "condition": "new",
-      "price": 135976.0,
+      "price": 135009.0,
       "price_currency": "CAD"
     },
     {
@@ -1612,7 +1601,9 @@
       "year": 2026,
       "make": "GMC",
       "model": "Savana",
-      "condition": "new"
+      "condition": "new",
+      "price": 61491.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 GMC Savana Cargo Van \"CARGO 3500 135\"\" WB\"",
@@ -1621,7 +1612,9 @@
       "year": 2026,
       "make": "GMC",
       "model": "Savana",
-      "condition": "new"
+      "condition": "new",
+      "price": 66566.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 GMC Savana Cargo Van \"CARGO 3500 155\"\" WB\"",
@@ -1630,17 +1623,8 @@
       "year": 2026,
       "make": "GMC",
       "model": "Savana",
-      "condition": "new"
-    },
-    {
-      "name": "2026 GMC Savana Cargo Van BASE",
-      "vin": "1GTW7AFP4T1241705",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/8ae3b8bf3c2f.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Savana",
       "condition": "new",
-      "price": 58256.0,
+      "price": 67201.0,
       "price_currency": "CAD"
     },
     {
@@ -1662,7 +1646,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 95487.0,
+      "price": 93520.0,
       "price_currency": "CAD"
     },
     {
@@ -1673,7 +1657,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 81792.0,
+      "price": 79825.0,
       "price_currency": "CAD"
     },
     {
@@ -1684,7 +1668,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 99282.0,
+      "price": 97315.0,
       "price_currency": "CAD"
     },
     {
@@ -1695,7 +1679,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 66707.0,
+      "price": 64740.0,
       "price_currency": "CAD"
     },
     {
@@ -2862,17 +2846,6 @@
       "model": "Silverado 1500",
       "condition": "new",
       "price": 108195.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chevrolet Tahoe Z71",
-      "vin": "1GNS6PKD3VR162537",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/new/b820865d79dd.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Tahoe",
-      "condition": "new",
-      "price": 106470.0,
       "price_currency": "CAD"
     },
     {
