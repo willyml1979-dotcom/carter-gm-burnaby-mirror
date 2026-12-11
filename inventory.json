@@ -1,42 +1,78 @@
 {
   "dealership": "Carter Gm Burnaby",
-  "generated_at": "2026-12-09T20:35:19",
-  "vehicle_count": 304,
+  "generated_at": "2026-12-10T18:05:12",
+  "vehicle_count": 321,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Used2008HondaFitFWDDX",
-      "vin": "JHMGD37218S802812",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/ba95933588c8.html",
+      "name": "Used2000ChevroletAstro PassengerRWDLT",
+      "vin": "1GNDM19W4YB113847",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/1b9725d98a98.html",
       "condition": "used",
-      "price": 7295.0,
+      "price": 9995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2013CadillacSRXAWDPerformance",
+      "vin": "3GYFNHE37DS598903",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/d90de4a303e1.html",
+      "condition": "used",
+      "price": 14995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2013ChevroletExpress PassengerRWDLS",
+      "vin": "1GAZGZFG0D1180780",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/a5d66af4e0d3.html",
+      "condition": "used",
+      "price": 17895.0,
       "price_currency": "CAD"
     },
     {
       "name": "Used2015BuickEncoreAWDLeather",
       "vin": "KL4CJGSB0FB220327",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/b017df26ff3d.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 15595.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2016JeepWrangler Unlimited4WDWillys Wheeler",
       "vin": "1C4BJWDG6GL158500",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/d4079ebfc12e.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 18795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2016Nissan370ZRWDTouring Sport",
+      "vin": "JN1AZ4EH1GM930544",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/5411dc9cfdb4.html",
+      "condition": "used",
+      "price": 25795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2017AudiA4AWDTechnik",
+      "vin": "WAUCNAF4XHN005507",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/3c7c955b9e29.html",
+      "condition": "used",
+      "price": 24895.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2017CadillacXT5AWDPlatinum AWD",
       "vin": "1GYKNFRS7HZ181827",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/bfe3bbbe4ec7.html",
       "condition": "used",
-      "price": 23795.0,
+      "price": 23195.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Used2017ChevroletSilverado 15004WDWork Truck",
-      "vin": "1GCVKNEH6HZ200609",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/54864d0db43d.html",
+      "name": "Certified Used2017ChevroletBolt EVFWDLT",
+      "vin": "1G1FW6S01H4161818",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/c3ff2e4ba5b8.html",
       "condition": "used"
     },
     {
@@ -48,10 +84,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2018NissanMuranoAWDSL",
-      "vin": "5N1AZ2MH3JN102219",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/002d02f9aac7.html",
-      "condition": "used"
+      "name": "Certified Used2018HyundaiIoniq Electric PlusFWDLimited",
+      "vin": "KMHC75LD3JU096135",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/15ed1174c60d.html",
+      "condition": "used",
+      "price": 19195.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Certified Used2018SubaruLegacyAWDLimited",
@@ -70,43 +108,33 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2019BMWX7AWDxDrive40i",
-      "vin": "5UXCW2C54KL080806",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/e0d14262a8ef.html",
-      "condition": "used",
-      "price": 40195.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Certified Used2019ChevroletTraverseAWDLT Cloth",
-      "vin": "1GNEVGKW0KJ205999",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/f2464d03f171.html",
-      "condition": "used",
-      "price": 20995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Certified Used2019GMCTerrainAWDSLT Diesel",
       "vin": "3GKALWEUXKL332435",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/ffe77e8cbb54.html",
       "condition": "used",
-      "price": 19395.0,
+      "price": 17895.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Certified Used2019VolvoV90 Cross CountryAWDT6 AWD",
-      "vin": "YV4A22NL4K1078093",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/2ae38f1e869a.html",
-      "condition": "used",
-      "price": 26795.0,
-      "price_currency": "CAD"
+      "name": "Certified Used2020ChevroletBlazerAWDPremier",
+      "vin": "3GNKBLRS3LS628969",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/0c170c38b6ad.html",
+      "condition": "used"
     },
     {
       "name": "Used2020ChevroletSilverado 15004WDLT",
       "vin": "1GCPYDEK6LZ277471",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/becfbc868f5a.html",
       "condition": "used",
-      "price": 27995.0,
+      "price": 26895.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Certified Used2020HyundaiElantraFWDPreferred w/Sun & Safety Package",
+      "vin": "KMHD84LF5LU084732",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/530e90103521.html",
+      "condition": "used",
+      "price": 13795.0,
       "price_currency": "CAD"
     },
     {
@@ -114,14 +142,30 @@
       "vin": "KM8J3CA40LU264813",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/4cb09739e0a7.html",
       "condition": "used",
-      "price": 18995.0,
+      "price": 17995.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Used2021CadillacEscalade4WDSport Platinum",
+      "vin": "1GYS4GKL7MR367650",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/0cba8ecd60db.html",
+      "condition": "used",
+      "price": 71885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Certified Used2021ChevroletColorado4WD4WD | 3.6L ENGINE/POWER SEAT/CANOPY/TRACTION CONTROL",
+      "vin": "1GCGTEEN0M1110473",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/274eab147432.html",
+      "condition": "used"
     },
     {
       "name": "Certified Used2021ChevroletTrailblazerAWDLT",
       "vin": "KL79MRSL3MB178497",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/5742794c7d67.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 22595.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Certified Used2021GMCSierra 15004WDElevation",
@@ -140,14 +184,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Certified Used2021KiaTellurideAWDSX",
-      "vin": "5XYP5DHC2MG188395",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/d1dc0620986a.html",
-      "condition": "used",
-      "price": 32995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Certified Used2021NissanRogueAWDSV",
       "vin": "5N1AT3BB0MC832479",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/85ce7ede10b2.html",
@@ -156,11 +192,35 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Certified Used2021ToyotaRAV4AWDHybrid Limited",
-      "vin": "2T3DWRFV4MW108100",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/465c68be0d2a.html",
+      "name": "Certified Used2021Ram15004WDTradesman",
+      "vin": "1C6RRFCG6MN528084",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/86a9789c199b.html",
       "condition": "used",
-      "price": 37595.0,
+      "price": 29995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2021Toyota4Runner4WDSR5",
+      "vin": "JTENU5JR8M5956948",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/8d1de7549065.html",
+      "condition": "used",
+      "price": 48995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Certified Used2022CadillacXT5FWDFWD Luxury",
+      "vin": "1GYKNAR48NZ152689",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/3ca6df68d723.html",
+      "condition": "used",
+      "price": 35695.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2022GMCSierra 15004WDDenali",
+      "vin": "3GTUUGED2NG669982",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/11dc19d78009.html",
+      "condition": "used",
+      "price": 46795.0,
       "price_currency": "CAD"
     },
     {
@@ -172,50 +232,46 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Certified Used2022HondaCivic SedanFWDTouring",
-      "vin": "2HGFE1F94NH000191",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/96f8d8e95934.html",
-      "condition": "used",
-      "price": 25995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Certified Used2022NissanMaximaFWDSL",
       "vin": "1N4AA6DVXNC505274",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/259c55c4145c.html",
       "condition": "used",
-      "price": 21495.0,
+      "price": 22995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Certified Used2023BuickEncore GXAWDPreferred",
-      "vin": "KL4MMCSL4PB021828",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/1cd59806278f.html",
+      "name": "Certified Used2022ToyotaCorollaFWDLE",
+      "vin": "5YFBPMBE7NP304895",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/e3fd6b1ff4f3.html",
       "condition": "used",
-      "price": 22975.0,
+      "price": 22594.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Certified Used2023CadillacXT4AWDAWD Sport",
-      "vin": "1GYFZFR41PF205577",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/df86ad347718.html",
-      "condition": "used",
-      "price": 35994.0,
-      "price_currency": "CAD"
+      "name": "Certified Used2023BuickEnvisionAWDAvenir",
+      "vin": "LRBFZSR40PD014015",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/42e934155a99.html",
+      "condition": "used"
     },
     {
-      "name": "Certified Used2023ChevroletBolt EUVFWDLT",
-      "vin": "1G1FY6S02P4171735",
-      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/a1fcf81e54cc.html",
-      "condition": "used",
-      "price": 25995.0,
-      "price_currency": "CAD"
+      "name": "Used2023ChevroletBolt EUVFWDLT",
+      "vin": "1G1FY6S08P4193626",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/ee7a81afe123.html",
+      "condition": "used"
     },
     {
       "name": "Certified Used2023ChevroletBolt EUVFWDPremier",
       "vin": "1G1FZ6S09P4171048",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/e31a744d5d1a.html",
       "condition": "used"
+    },
+    {
+      "name": "Certified Used2023ChevroletSilverado 15004WDCustom",
+      "vin": "1GCPDBEK3PZ169069",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/0bf88b61c1fd.html",
+      "condition": "used",
+      "price": 35495.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Certified Used2023ChevroletTrailblazerAWDRS",
@@ -226,9 +282,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2023ChevroletTraverseAWDRS",
+      "name": "Certified Used2023ChevroletTraverseAWDRS",
       "vin": "1GNEVJKW5PJ292318",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/74773e3c549a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Certified Used2023GMCSierra 15004WDElevation",
+      "vin": "3GTPUCEK0PG341452",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/6d2cd39a614b.html",
       "condition": "used"
     },
     {
@@ -236,7 +298,23 @@
       "vin": "1GKS2JKT4PR250447",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/85eec3b3b505.html",
       "condition": "used",
-      "price": 74995.0,
+      "price": 73995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Certified Used2023KiaSportageAWDEX",
+      "vin": "KNDPVCAF1P7126566",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/17f4a5885fe5.html",
+      "condition": "used",
+      "price": 25695.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2023MitsubishiEclipse Cross4WDCarbon Edition",
+      "vin": "JA4ATVAA1PZ606696",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/7b2019374d92.html",
+      "condition": "used",
+      "price": 23895.0,
       "price_currency": "CAD"
     },
     {
@@ -244,7 +322,23 @@
       "vin": "2T3RWRFVXPW159885",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/76f80a5b7ae8.html",
       "condition": "used",
-      "price": 40995.0,
+      "price": 39995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Certified Used2024ChevroletTraverseAWDLT",
+      "vin": "1GNEVGKS4RJ184713",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/38ce54947af9.html",
+      "condition": "used",
+      "price": 41395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Certified Used2024ChevroletTraxFWDACTIV",
+      "vin": "KL77LKE27RC148652",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/2fd350e18da0.html",
+      "condition": "used",
+      "price": 24924.0,
       "price_currency": "CAD"
     },
     {
@@ -256,11 +350,49 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Certified Used2024GMCSierra 15004WDElevation",
+      "vin": "1GTUUCED1RZ255543",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/f9fb326f000c.html",
+      "condition": "used",
+      "price": 53995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Certified Used2024GMCTerrainAWDDenali",
       "vin": "3GKALXEG3RL284383",
       "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/2b4c4699f42c.html",
       "condition": "used",
-      "price": 27495.0,
+      "price": 25995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Certified Used2024ToyotaCorollaFWDLE",
+      "vin": "5YFB4MDE1RP119642",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/e9938726568b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Certified Used2025GMCCanyon4WDElevation",
+      "vin": "1GTP2BEK4S1185438",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/5c37a9d65889.html",
+      "condition": "used",
+      "price": 48996.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Certified Used2026ChevroletTraverseAWDRS",
+      "vin": "1GNEVLKS6TJ226654",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/d6e5a4b0ab7c.html",
+      "condition": "used",
+      "price": 66495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Certified Used2026ToyotaTundra4WDLimited",
+      "vin": "5TFWC5DB3TX116248",
+      "url": "https://willyml1979-dotcom.github.io/carter-gm-burnaby-mirror/used/0fbff41d5ea6.html",
+      "condition": "used",
+      "price": 69495.0,
       "price_currency": "CAD"
     },
     {
